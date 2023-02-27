@@ -78,6 +78,6 @@ Para realizar o cadastro de uma nova lanchonete no menu principal do sistema, te
 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 
 
-![Sem título](https://user-images.githubusercontent.com/99188779/221697323-3cfc2284-3dc8-4e03-9c2c-34f20f91e6be.png)
-![1](https://user-images.githubusercontent.com/99188779/221697345-4e79c1c3-2ebe-4b35-9c09-265e12f30c5b.png)
+ ![Sem título](https://user-images.githubusercontent.com/99188779/221697323-3cfc2284-3dc8-4e03-9c2c-34f20f91e6be.png)
+  ![1](https://user-images.githubusercontent.com/99188779/221697345-4e79c1c3-2ebe-4b35-9c09-265e12f30c5b.png)
 
