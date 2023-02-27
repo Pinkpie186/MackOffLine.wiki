@@ -75,9 +75,8 @@ Na interface de login do usuário, o sistema irá requisitar TIA ou DRT para alu
 * Cadastrar lanchonete;
 Para realizar o cadastro de uma nova lanchonete no menu principal do sistema, terá um ícone na aba Cadastro, de Cadastrar Lanchonete, quando o funcionário selecionar está opção, o sistema exibirá um formulário para o usuário preencher as informações básicas da lanchonete, como nome, endereço, telefone e horário de funcionamento. O usuário preenche os campos do formulário e clica no botão "Enviar", o sistema verifica se todas as informações obrigatórias foram fornecidas corretamente, com isso armazena as informações da lanchonete no banco de dados e exibe uma mensagem de confirmação para o usuário, informando que a lanchonete foi registrada com sucesso. Sendo assim, a lanchonete é exibida na lista de lanchonetes registradas no sistema.
 
-3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
+### 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 
-
- ![Sem título](https://user-images.githubusercontent.com/99188779/221697323-3cfc2284-3dc8-4e03-9c2c-34f20f91e6be.png)
-  ![1](https://user-images.githubusercontent.com/99188779/221697345-4e79c1c3-2ebe-4b35-9c09-265e12f30c5b.png)
+![Sem título](https://user-images.githubusercontent.com/99188779/221697323-3cfc2284-3dc8-4e03-9c2c-34f20f91e6be.png)
+![1](https://user-images.githubusercontent.com/99188779/221697345-4e79c1c3-2ebe-4b35-9c09-265e12f30c5b.png)
 
