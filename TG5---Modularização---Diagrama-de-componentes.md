@@ -37,8 +37,8 @@ Interface REQUERIDA: depende de outros componentes para exercer e realizar suas 
 **5. ValidadorPagamento (provedora)**
 
 * GerenciamentoVenda: Acesso aos dados do pagamento, é necessário saber a descrição do pedido e o total a ser quitado.
-
 * Firewall: proteger todo o processo de pagamento.
+
 
 **6. Firewall (provedora)**
 
