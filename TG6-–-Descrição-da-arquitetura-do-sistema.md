@@ -1,5 +1,6 @@
 ## Utilizar o diagrama de pacotes para representar a arquitetura do sistema do projeto.
 
+![PackageDiagram](https://github.com/Pinkpie186/MackOffLine/assets/99188779/d970f01a-22ec-4cda-8f6e-e8539d04f323)
 
 
 ## Utilizar como base uma das arquiteturas apresentadas (camadas, limpa, microsserviços, etc).
